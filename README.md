@@ -15,7 +15,7 @@
 - Hands-on with **Nmap, Burp Suite and Metasploit** on Hack The Box (`darkangel79`, Skilled)
 - Build my own tooling in **Python** and **Go**, and run infrastructure on **AWS** with **Terraform**
 - Linux user for ~4 years (Arch + Hyprland); currently learning reverse engineering and binary exploitation
-
+- **nixpkgs maintainer:** maintain [riffle](https://github.com/NixOS/nixpkgs/search?q=riffle) in NixOS/nixpkgs
 ## Featured work
 
 ### [reconforge](https://github.com/Naved124/reconforge)
