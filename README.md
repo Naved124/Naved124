@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/naved-khan-5102a52a0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/NavedKhan371877"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://naved124.github.io"><img src="https://img.shields.io/badge/Blog-security%20notes-222?style=for-the-badge&logo=hugo&logoColor=white" alt="Blog" /></a>
   <a href="https://profile.hackthebox.com/profile/019fff3f-1f44-7340-a937-47140f1f94a2?utm_medium=copy_url"><img src="https://img.shields.io/badge/Hack%20The%20Box-Skilled-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box" /></a>
 </p>
 
