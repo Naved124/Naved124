@@ -6,7 +6,7 @@
   <a href="https://navedkhan.dev"><img src="https://img.shields.io/badge/navedkhan.dev-notes-222?style=for-the-badge&logo=hugo&logoColor=white" alt="Notes: navedkhan.dev" /></a>
   <a href="https://navedkhan.dev/portfolio/"><img src="https://img.shields.io/badge/Portfolio-ffb547?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/md-naved-raja-khan-5102a52a0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/NavedKhan371877"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://x.com/navedsec"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://orcid.org/0009-0004-0426-2822"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://profile.hackthebox.com/profile/019fff3f-1f44-7340-a937-47140f1f94a2"><img src="https://img.shields.io/badge/Hack%20The%20Box-Skilled-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box: Skilled" /></a>
 </p>
@@ -23,8 +23,8 @@ I build low-level security tools, then try to break them before anyone else does
 
 ## Featured work
 
-### [Tephra](https://github.com/Naved124/Tephra)
-Runtime security sensor for Kubernetes. eBPF programs in the kernel (C) and an agent in Go watch process, file and network activity on every node, tie each event to its pod, and alert through **36 detection rules**, 6 of which can block. Tested by an attack harness of 22 techniques and **27 evasion scenarios**, with a published report of what still gets through. Runs on kernels 5.15 and up without compiling on the node. [Day 1 write-up](https://navedkhan.dev/notes/building-tephra-day-1/)
+### [Tephra](https://github.com/tephrasec/tephra) · [tephrasec.tech](https://tephrasec.tech)
+eBPF runtime security for Kubernetes that stays on guard when someone tries to blind it. eBPF programs in the kernel (C) and an agent in Go watch process, file and network activity on every node, tie each event to its pod, and alert through **37 detection rules**, 6 of which can block with BPF LSM. If an attacker kills, freezes or floods the sensor, the kill is still recorded, and while it's blind the kernel refuses the usual next moves. Tested by an attack harness of 22 techniques (**22 of 22** detected on Linux 5.15) and **27 evasion scenarios**, with a published report of what still gets through. **[v0.1.0-rc.1](https://github.com/tephrasec/tephra/releases/tag/v0.1.0-rc.1) is out for testing.** Build log: [day 1](https://navedkhan.dev/notes/building-tephra-day-1/) to [day 8](https://navedkhan.dev/notes/building-tephra-day-8/).
 
 ### [Fulgurite](https://github.com/Naved124/fulgurite)
 Disassembler and decompiler in Rust whose guesses are **visible, explainable and reversible**: every claim carries a confidence and its evidence, any line can answer "why does it say this?", and a rejected inference stays rejected. Loads ELF and PE, decodes x86-64 and ARM64 (the ARM64 decoder generated from Arm's machine-readable specification), recovers functions and cross-references. Tested against readelf, objdump and llvm-mc, with four fuzz targets.
