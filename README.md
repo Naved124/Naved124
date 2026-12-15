@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://navedkhan.dev"><img src="banner.png" alt="Detection by day. Evasion by night. Same author, both sides. The notebook keeps score. MD Naved Raja Khan, security research and systems engineering." /></a>
+  <a href="https://navedkhan.dev?v=2"><img src="banner.png" alt="Detection by day. Evasion by night. Same author, both sides. The notebook keeps score. MD Naved Raja Khan, security research and systems engineering." /></a>
 </p>
 
 <p align="center">
