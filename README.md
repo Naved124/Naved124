@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://navedkhan.dev?v=2"><img src="banner.png" alt="I find bugs in other people's code.
+  <a href="https://navedkhan.dev?v=2"><img src="site-card.png" alt="I find bugs in other people's code.
 I build the tools to find more.
 Every miss stays on the record." /></a>
 </p>
